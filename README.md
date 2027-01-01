@@ -68,14 +68,6 @@
 
 ---
 
-## 📊 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vansh-Ghanchi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
 <p align="center">
   <i>"Combining analytical rigor with clean UI craftsmanship — turning raw data into clear decisions."</i>
 </p>
