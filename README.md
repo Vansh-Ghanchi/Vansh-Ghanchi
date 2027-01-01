@@ -2,6 +2,9 @@
 <h3 align="center">Data Science & Analytics | Python • PostgreSQL • Power BI • Frontend & UI/UX</h3>
 
 <p align="center">
+  <a href="https://vansh-portfolio-bay.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/vansh-ghanchi-aab168405/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
